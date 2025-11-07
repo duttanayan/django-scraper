@@ -1,0 +1,28 @@
+GET /api/login/
+HTTP 405 Method Not Allowed
+Allow: POST, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+{
+    "detail": "Method \"GET\" not allowed."
+}
+
+//Response
+{
+    "username": "testuser",
+    "password": "123abc#e"
+}
+
+
+POST /api/login/
+HTTP 200 OK
+Allow: POST, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+{
+    "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc2MjU4NzU0NywiaWF0IjoxNzYyNTAxMTQ3LCJqdGkiOiJmYmRjZDU4N2YyYTE0NDVmYjVkNTgxODkzNzYwYWU3OSIsInVzZXJfaWQiOiIxIn0.Ffy6eUQ5CoPvH59RU1AlENk5aq3UGNZ6FrYMlVU4cLw",
+    "access": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzYyNTAxNDQ3LCJpYXQiOjE3NjI1MDExNDgsImp0aSI6ImQ4MTAyNWVjODViODQ5ODBiOTI0ZTY5MjhkY2NlNGEyIiwidXNlcl9pZCI6IjEifQ.jD6uLaewlNVgCVRULAMISMLX8-JhI8qffyFAKw3wE1w",
+    "message": "Login successful"
+}
